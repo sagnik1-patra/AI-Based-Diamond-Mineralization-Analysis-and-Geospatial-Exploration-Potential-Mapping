@@ -1,4 +1,4 @@
-# AI-Based Diamond Mineralization Analysis and Geospatial Exploration Potential Mapping
+# AI-Based Diamond Mineralization Analysis and Geospatial Exploration Potential Mapping 
 
 ## Project Overview
 
