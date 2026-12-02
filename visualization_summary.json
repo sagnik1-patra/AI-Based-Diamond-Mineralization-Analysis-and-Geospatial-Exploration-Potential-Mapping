@@ -1,0 +1,58 @@
+{
+    "project_name": "AI-Based Diamond Mineralization Analysis and Geospatial Exploration Potential Mapping",
+    "model_mode": "supervised_classification",
+    "total_records": 13,
+    "training_epochs": 150,
+    "training_samples": 7,
+    "testing_samples": 3,
+    "evaluation_results": {
+        "Random Forest": {
+            "accuracy": 0.6666666666666666,
+            "precision": 0.8333333333333334,
+            "recall": 0.6666666666666666,
+            "f1_score": 0.6666666666666666
+        },
+        "ANN": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+        }
+    },
+    "generated_files": [
+        "accuracy_graph.png",
+        "actual_vs_predicted.csv",
+        "actual_vs_predicted.png",
+        "comparison_graph.png",
+        "confusion_matrix.csv",
+        "confusion_matrix.png",
+        "correlation_matrix.csv",
+        "feature_importance.csv",
+        "feature_importance.png",
+        "geospatial_map.png",
+        "geospatial_prediction_map.png",
+        "heatmap.png",
+        "hostrock_distribution.png",
+        "loss_graph.png",
+        "mineralization_heatmap.png",
+        "prediction_distribution.png",
+        "predictions.csv",
+        "predictions_graph.png",
+        "results.csv",
+        "results_graph.png",
+        "state_distribution.csv",
+        "state_distribution.png",
+        "visualization_summary.json",
+        "visualization_summary.yaml"
+    ],
+    "limitations": [
+        "Classification confidence is not diamond discovery probability.",
+        "Spatial density represents recorded occurrences only.",
+        "Full-dataset predictions include training records.",
+        "Independent geological validation is required."
+    ],
+    "best_model": "ANN",
+    "best_test_accuracy": 1.0,
+    "average_classification_confidence": 87.50950622558594,
+    "geological_clusters": 4
+}

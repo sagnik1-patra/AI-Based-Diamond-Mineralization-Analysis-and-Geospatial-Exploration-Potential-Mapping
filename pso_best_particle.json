@@ -1,0 +1,15 @@
+{
+    "mask": [
+        1,
+        0,
+        0,
+        0
+    ],
+    "selected_features": [
+        "LATITUDE_DECIMAL"
+    ],
+    "n_estimators": 139,
+    "max_depth": 6,
+    "min_samples_split": 3,
+    "min_samples_leaf": 1
+}

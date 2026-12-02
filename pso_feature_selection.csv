@@ -1,0 +1,5 @@
+Feature,Selected,Status
+LATITUDE_DECIMAL,1,Selected
+LONGITUDE_DECIMAL,0,Rejected
+STATE,0,Rejected
+FORMATION,0,Rejected

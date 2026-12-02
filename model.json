@@ -1,0 +1,108 @@
+{
+    "project": {
+        "name": "AI-Based Diamond Mineralization Analysis and Geospatial Exploration Potential Mapping",
+        "version": "1.0.0",
+        "domain": "Geological Data Science",
+        "dataset": "Diamond_1.xls",
+        "random_seed": 42
+    },
+    "dataset": {
+        "original_records": 14,
+        "processed_records": 13,
+        "columns": [
+            "METALLOGENESIS",
+            "LOCALITY",
+            "STATE",
+            "TOPOSHEET",
+            "LATITUDE",
+            "LONGITUDE",
+            "COMMODITY",
+            "HOSTROCK",
+            "MORPHOGENESIS",
+            "FORMATION",
+            "LATITUDE_DECIMAL",
+            "LONGITUDE_DECIMAL",
+            "GEOLOGICAL_CLUSTER",
+            "PREDICTED_HOSTROCK",
+            "CLASSIFICATION_CONFIDENCE"
+        ],
+        "labelled_classification_records": 10
+    },
+    "features": {
+        "numeric_features": [
+            "LATITUDE_DECIMAL",
+            "LONGITUDE_DECIMAL"
+        ],
+        "categorical_features": [
+            "STATE",
+            "FORMATION"
+        ],
+        "selected_features": [
+            "LATITUDE_DECIMAL",
+            "LONGITUDE_DECIMAL",
+            "STATE",
+            "FORMATION"
+        ],
+        "target": "HOSTROCK",
+        "classes": [
+            "KIMBERLITE",
+            "KIMBERLITE DIATREME"
+        ]
+    },
+    "model": {
+        "mode": "supervised_classification",
+        "framework": "TensorFlow Keras",
+        "optimizer": "Adam",
+        "maximum_epochs": 150,
+        "random_forest_enabled": true,
+        "random_forest_estimators": 200,
+        "input_dimension": 10
+    },
+    "geospatial_clustering": {
+        "algorithm": "DBSCAN",
+        "distance_metric": "haversine",
+        "radius_km": 100,
+        "min_samples": 2,
+        "number_of_clusters": 4,
+        "noise_points": 3
+    },
+    "training": {
+        "training_samples": 7,
+        "testing_samples": 3,
+        "number_of_classes": 2
+    },
+    "evaluation": {
+        "Random Forest": {
+            "accuracy": 0.6666666666666666,
+            "precision": 0.8333333333333334,
+            "recall": 0.6666666666666666,
+            "f1_score": 0.6666666666666666
+        },
+        "ANN": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+        }
+    },
+    "output_files": {
+        "keras_model": "model.h5",
+        "pickle_bundle": "model.pkl",
+        "yaml_configuration": "model.yaml",
+        "json_configuration": "model.json",
+        "keras_architecture": "model_architecture.json",
+        "cleaned_dataset": "cleaned_dataset.csv",
+        "predictions": "predictions.csv",
+        "results": "results.csv",
+        "training_history": "training_history.csv"
+    },
+    "limitations": [
+        "Dataset contains known mineral occurrences.",
+        "No verified negative diamond occurrence samples.",
+        "Classification confidence is not diamond discovery probability.",
+        "Small sample size limits model generalization.",
+        "Coordinate ranges are represented by midpoints.",
+        "DBSCAN clusters are exploratory.",
+        "Independent geological validation is required."
+    ]
+}

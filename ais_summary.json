@@ -1,0 +1,99 @@
+{
+    "project_name": "AIS-Based Diamond Mineralization Analysis and Geospatial Exploration Potential Mapping",
+    "model_mode": "supervised_classification",
+    "best_ais_fitness": 0.8838888888888888,
+    "best_antibody": {
+        "mask": [
+            0,
+            0,
+            0,
+            1
+        ],
+        "n_estimators": 117,
+        "max_depth": 6,
+        "min_samples_split": 2,
+        "min_samples_leaf": 2
+    },
+    "total_records": 13,
+    "selected_features": [
+        "FORMATION"
+    ],
+    "evaluation_results": [
+        {
+            "Model": "Baseline Random Forest",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        },
+        {
+            "Model": "Decision Tree",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        },
+        {
+            "Model": "AIS Random Forest",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        },
+        {
+            "Model": "AIS Feature-Selected ANN",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        }
+    ],
+    "performance_improvement": {
+        "baseline_accuracy": 0.5,
+        "ais_accuracy": 0.5,
+        "accuracy_improvement_percentage_points": 0.0
+    },
+    "execution_time_seconds": 169.48621344566345,
+    "generated_files": [
+        "ais_accuracy_graph.png",
+        "ais_actual_vs_predicted.csv",
+        "ais_actual_vs_predicted.png",
+        "ais_best_antibody.json",
+        "ais_classification_report.csv",
+        "ais_cleaned_dataset.csv",
+        "ais_comparison_graph.png",
+        "ais_confusion_matrix.csv",
+        "ais_confusion_matrix.png",
+        "ais_convergence_graph.png",
+        "ais_correlation_matrix.csv",
+        "ais_feature_importance.csv",
+        "ais_feature_importance.png",
+        "ais_feature_selection.csv",
+        "ais_feature_selection.png",
+        "ais_geospatial_map.png",
+        "ais_geospatial_prediction_map.png",
+        "ais_heatmap.png",
+        "ais_hostrock_distribution.csv",
+        "ais_hostrock_distribution.png",
+        "ais_loss_graph.png",
+        "ais_mineralization_heatmap.png",
+        "ais_model.h5",
+        "ais_model.json",
+        "ais_model.pkl",
+        "ais_model.yaml",
+        "ais_model_architecture.json",
+        "ais_optimization_history.csv",
+        "ais_prediction_distribution.csv",
+        "ais_prediction_distribution.png",
+        "ais_predictions.csv",
+        "ais_predictions_graph.png",
+        "ais_results.csv",
+        "ais_results_graph.png",
+        "ais_state_distribution.csv",
+        "ais_state_distribution.png",
+        "ais_summary.json",
+        "ais_summary.yaml",
+        "ais_test_predictions.csv",
+        "ais_training_history.csv"
+    ]
+}
