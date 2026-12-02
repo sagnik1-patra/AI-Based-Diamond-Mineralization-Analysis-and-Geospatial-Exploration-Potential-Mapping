@@ -1,0 +1,5 @@
+{
+    "baseline_accuracy": 0.5,
+    "pso_accuracy": 0.5,
+    "accuracy_improvement_percentage_points": 0.0
+}

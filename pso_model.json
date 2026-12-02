@@ -1,0 +1,126 @@
+{
+    "project": {
+        "name": "PSO-Based Diamond Mineralization Analysis and Geospatial Exploration Potential Mapping",
+        "version": "1.0.0",
+        "dataset": "Diamond_1.xls",
+        "input_file": "cleaned_dataset.csv",
+        "algorithm": "Particle Swarm Optimization",
+        "random_seed": 42
+    },
+    "pso_parameters": {
+        "swarm_size": 15,
+        "iterations": 20,
+        "dimensions": 8,
+        "inertia_max": 0.9,
+        "inertia_min": 0.4,
+        "cognitive_coefficient": 1.5,
+        "social_coefficient": 1.5,
+        "feature_penalty": 0.02,
+        "best_fitness": 0.6616666666666666,
+        "best_position": [
+            0.64984660155482,
+            0.08444432113988909,
+            0.41580740217060963,
+            0.04161417386189248,
+            138.67798023379416,
+            6.288195760326209,
+            2.8671451331962814,
+            1.4136118708902066
+        ],
+        "unique_fitness_evaluations": 231,
+        "best_parameters": {
+            "mask": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "selected_features": [
+                "LATITUDE_DECIMAL"
+            ],
+            "n_estimators": 139,
+            "max_depth": 6,
+            "min_samples_split": 3,
+            "min_samples_leaf": 1
+        }
+    },
+    "dataset": {
+        "total_records": 13,
+        "training_samples": 8,
+        "testing_samples": 2,
+        "original_features": [
+            "LATITUDE_DECIMAL",
+            "LONGITUDE_DECIMAL",
+            "STATE",
+            "FORMATION"
+        ],
+        "selected_features": [
+            "LATITUDE_DECIMAL"
+        ],
+        "number_of_selected_features": 1,
+        "target": "HOSTROCK",
+        "class_names": [
+            "KIMBERLITE",
+            "KIMBERLITE DIATREME"
+        ]
+    },
+    "model": {
+        "mode": "supervised_classification",
+        "input_dimension": 1,
+        "training_epochs": 147,
+        "keras_model": "pso_model.h5",
+        "pickle_model": "pso_model.pkl"
+    },
+    "geospatial_analysis": {
+        "algorithm": "DBSCAN",
+        "radius_km": 100,
+        "min_samples": 2,
+        "number_of_clusters": 4,
+        "noise_points": 3
+    },
+    "evaluation": [
+        {
+            "Model": "Baseline Random Forest",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        },
+        {
+            "Model": "Decision Tree",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        },
+        {
+            "Model": "PSO Random Forest",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        },
+        {
+            "Model": "PSO Feature-Selected ANN",
+            "accuracy": 0.5,
+            "precision": 0.25,
+            "recall": 0.5,
+            "f1_score": 0.3333333333333333
+        }
+    ],
+    "performance_improvement": {
+        "baseline_accuracy": 0.5,
+        "pso_accuracy": 0.5,
+        "accuracy_improvement_percentage_points": 0.0
+    },
+    "execution_time_seconds": 244.1241340637207,
+    "limitations": [
+        "Known diamond occurrences do not provide verified negative occurrence samples.",
+        "Classification confidence is not a diamond discovery probability.",
+        "PSO does not guarantee improvement over baseline models.",
+        "Random held-out evaluation does not establish spatial generalization.",
+        "Full dataset predictions include training and testing records.",
+        "ANN uses PSO-selected features, but its own hyperparameters are not PSO optimized.",
+        "DBSCAN clusters represent exploratory spatial patterns."
+    ]
+}

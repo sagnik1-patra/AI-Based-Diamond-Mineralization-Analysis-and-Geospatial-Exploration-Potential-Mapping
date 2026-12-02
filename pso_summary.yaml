@@ -1,0 +1,89 @@
+project_name: PSO-Based Diamond Mineralization Analysis and Geospatial Exploration
+  Potential Mapping
+model_mode: supervised_classification
+best_pso_fitness: 0.6616666666666666
+best_parameters:
+  mask:
+  - 1
+  - 0
+  - 0
+  - 0
+  selected_features: &id001
+  - LATITUDE_DECIMAL
+  n_estimators: 139
+  max_depth: 6
+  min_samples_split: 3
+  min_samples_leaf: 1
+total_records: 13
+selected_features: *id001
+evaluation_results:
+- Model: Baseline Random Forest
+  accuracy: 0.5
+  precision: 0.25
+  recall: 0.5
+  f1_score: 0.3333333333333333
+- Model: Decision Tree
+  accuracy: 0.5
+  precision: 0.25
+  recall: 0.5
+  f1_score: 0.3333333333333333
+- Model: PSO Random Forest
+  accuracy: 0.5
+  precision: 0.25
+  recall: 0.5
+  f1_score: 0.3333333333333333
+- Model: PSO Feature-Selected ANN
+  accuracy: 0.5
+  precision: 0.25
+  recall: 0.5
+  f1_score: 0.3333333333333333
+performance_improvement:
+  baseline_accuracy: 0.5
+  pso_accuracy: 0.5
+  accuracy_improvement_percentage_points: 0.0
+execution_time_seconds: 244.1241340637207
+generated_files:
+- pso_accuracy_graph.png
+- pso_actual_vs_predicted.csv
+- pso_actual_vs_predicted.png
+- pso_best_particle.json
+- pso_classification_report.csv
+- pso_cleaned_dataset.csv
+- pso_comparison_graph.png
+- pso_confusion_matrix.csv
+- pso_confusion_matrix.png
+- pso_convergence_graph.png
+- pso_correlation_matrix.csv
+- pso_feature_importance.csv
+- pso_feature_importance.png
+- pso_feature_selection.csv
+- pso_feature_selection.png
+- pso_final_swarm.csv
+- pso_geospatial_map.png
+- pso_geospatial_prediction_map.png
+- pso_heatmap.png
+- pso_hostrock_distribution.csv
+- pso_hostrock_distribution.png
+- pso_inertia_weight_graph.png
+- pso_loss_graph.png
+- pso_mineralization_heatmap.png
+- pso_model.h5
+- pso_model.json
+- pso_model.pkl
+- pso_model.yaml
+- pso_model_architecture.json
+- pso_optimization_history.csv
+- pso_performance_improvement.json
+- pso_prediction_distribution.csv
+- pso_prediction_distribution.png
+- pso_predictions.csv
+- pso_predictions_graph.png
+- pso_results.csv
+- pso_results_graph.png
+- pso_state_distribution.csv
+- pso_state_distribution.png
+- pso_summary.json
+- pso_summary.yaml
+- pso_swarm_fitness_graph.png
+- pso_test_predictions.csv
+- pso_training_history.csv
